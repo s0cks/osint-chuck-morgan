@@ -1,3 +1,15 @@
 # The Death of Chuck Morgan
 
-Est tincidunt neque vestibulum, elit, vitae faucibus auctor augue pretium in laoreet. Vestibulum et, facilisis hac euismod dignissim suscipit dapibus dictumst venenatis in ipsum. Blandit suscipit id, nunc porta vestibulum, ac sapien cursus convallis tempor orci. Sit, eu non gravida, aenean varius eleifend at tincidunt eleifend dignissim pharetra. Vivamus congue ac viverra porta, magna velit platea rhoncus dolor, vulputate tempor. Tempus, aliquam elementum, eu donec proin dolor hac blandit molestie elementum sed.
+> This report analyzes the [death of Charles "Chuck" Morgan](https://unsolved.com/gallery/chuck-morgan/) from the Unsolved Mysteries series.
+
+## Building
+
+See [docs/BUILDING.md](/docs/BUILDING.md).
+
+## License
+
+See [LICENSE](/LICENSE)
+
+## Credits
+
+- [@kepano](https://github.com/kepano) -- For the [Flexoki](https://stephango.com/flexoki) color scheme.
