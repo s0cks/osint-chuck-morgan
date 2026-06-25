@@ -1,0 +1,38 @@
+version: "3"
+vars:
+  VERSION: '{{.VERSION | default "latest" }}'
+  DOCUMENT_NAME: main
+tasks:
+  compile:
+    internal: true
+    cmds:
+      - |
+        typst compile {{.DOCUMENT_NAME}}.typ {{.DOCUMENT_NAME}}-{{.VERSION}}-{{.DOCUMENT_THEME}}.pdf \
+          --input version={.VERSION}} \
+          --input theme={{.DOCUMENT_THEME}}
+    sources:
+      - "{{.DOCUMENT_NAME}}.typ"
+      - src/
+    generates:
+      - "{{.DOCUMENT_NAME}}-{{.VERSION}}-{{.DOCUMENT_THEME}}.pdf"
+  compile-doc-light:
+    cmds:
+      - task: compile
+        vars:
+          DOCUMENT_THEME: light
+  compile-doc-dark:
+    cmds:
+      - task: compile
+        vars:
+          DOCUMENT_THEME: dark
+  build:
+    parallel: true
+    deps:
+      - compile-doc-light
+      - compile-doc-dark
+  clean:
+    cmds:
+      - rm -rf *.pdf
+  default:
+    deps:
+      - build
