@@ -14,7 +14,9 @@ You will need the following things to build everything:
 
 ## Compiling The Light Document
 
-> This document uses a light color scheme
+> This is the default style
+
+You can build a document using the light color scheme by doing the following:
 
 ### Using Task
 
@@ -34,7 +36,7 @@ typst compile main.typ \
 
 ## Compiling The Dark Document
 
-> This document uses a dark color scheme
+You can build a document using the dark color scheme by doing the following:
 
 ### Using Task
 
